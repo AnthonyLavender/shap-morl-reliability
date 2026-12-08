@@ -1,0 +1,8 @@
+regime_name,count_cheap_low_nutrition,count_high_nutrition_high_cost,count_low_waste_high_cost,count_low_waste_low_nutrition,prop_cheap_low_nutrition,prop_high_nutrition_high_cost,prop_low_waste_high_cost,prop_low_waste_low_nutrition
+balanced,0,0,0,21,0.0,0.0,0.0,1.0
+mild_cost,0,0,0,21,0.0,0.0,0.0,1.0
+mild_nutrition,0,0,4,17,0.0,0.0,0.19047619047619047,0.8095238095238095
+mild_waste,0,0,1,20,0.0,0.0,0.047619047619047616,0.9523809523809523
+strong_cost,1,0,0,20,0.047619047619047616,0.0,0.0,0.9523809523809523
+strong_nutrition,0,7,13,1,0.0,0.3333333333333333,0.6190476190476191,0.047619047619047616
+strong_waste,0,0,5,16,0.0,0.0,0.23809523809523808,0.7619047619047619

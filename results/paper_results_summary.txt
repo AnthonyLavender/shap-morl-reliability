@@ -1,0 +1,21 @@
+Paper Results Summary
+=====================
+
+Policy behaviour:
+- strong_cost mean meal cost: 2.688
+- strong_nutrition mean nutrition score: 0.677
+- strong_waste mean waste score: 0.057
+
+Surrogate fidelity:
+- test top-1 accuracy: 0.7710
+- test macro-F1: 0.3171
+
+Explanation stability:
+- global mean Spearman: 0.8901
+- local mean Spearman: 0.8016
+- global mean top-3 overlap: 0.6825
+- local mean top-3 overlap: 0.6812
+
+Methodological note:
+- Local stability was computed using fixed context_id matches across regimes.
+- Top-10 overlap is expected to be high because the state has 10 features.
